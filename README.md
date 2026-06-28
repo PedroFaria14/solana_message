@@ -1,0 +1,1 @@
+Este programa desenvolvido em Anchor implementa um sistema descentralizado de registro de mensagens na Solana. O contrato possui instruções para inicializar uma PDA (Program Derived Address) com espaço alocado e realizar mutações de estado seguras, permitindo a gravação de textos diretamente na blockchain via RPC
